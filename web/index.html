@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>sme-operations — what needs doing?</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>What needs doing?</h1>
+    <div class="meta">
+      <span id="generated"></span>
+      <button id="refresh" type="button">Refresh</button>
+    </div>
+  </header>
+
+  <section class="counts" id="counts"></section>
+
+  <main>
+    <section class="lane" data-urgency="high">
+      <h2>Today <span class="count" id="count-high">0</span></h2>
+      <ul id="lane-high"></ul>
+    </section>
+    <section class="lane" data-urgency="medium">
+      <h2>This week <span class="count" id="count-medium">0</span></h2>
+      <ul id="lane-medium"></ul>
+    </section>
+    <section class="lane" data-urgency="low">
+      <h2>Watching <span class="count" id="count-low">0</span></h2>
+      <ul id="lane-low"></ul>
+    </section>
+  </main>
+
+  <section class="digest">
+    <h2>Today's digest</h2>
+    <pre id="digest">loading…</pre>
+  </section>
+
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+build/
+dist/
+node_modules/
+business_admin_outputs/
+*.spec.bak
+*.log
+.DS_Store
+*:Zone.Identifier
+
+# Generated artefacts — regenerate via scripts/daily-digest.js
+data/latest-digest.json
+
+# Inbox sidecars are derivable from source files
+inbox/*.meta.json
+inbox/_processed/*.meta.json

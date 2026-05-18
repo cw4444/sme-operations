@@ -1,0 +1,6 @@
+{
+  "contacts": [
+    { "name": "Jordan Pike", "role": "Procurement", "email": "jordan.pike@acme.example.com", "phone": "+44 20 7946 0142", "primary": true },
+    { "name": "Sam Reilly", "role": "Site manager", "email": "sam.reilly@acme.example.com", "phone": "+44 7700 900142", "primary": false }
+  ]
+}

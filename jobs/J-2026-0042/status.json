@@ -1,0 +1,10 @@
+{
+  "job_id": "J-2026-0042",
+  "stage": "in-progress",
+  "owner": "Charli",
+  "next_action": "Confirm worktop template appointment for 2026-05-19",
+  "due_date": "2026-05-19",
+  "last_touched": "2026-05-12",
+  "client_id": "acme-co",
+  "quoted_amount": 3040
+}

@@ -1,0 +1,17 @@
+{
+  "name": "sme-operations",
+  "version": "0.1.0",
+  "description": "Local-first operations workspace for a tiny business",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "inbox": "node scripts/process-inbox.js",
+    "inbox:apply": "node scripts/process-inbox.js --apply",
+    "digest": "node scripts/daily-digest.js",
+    "serve": "node scripts/server.js",
+    "status": "node scripts/status.js"
+  }
+}

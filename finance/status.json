@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "INV-2026-0011",
+      "client_id": "acme-co",
+      "amount": 1520,
+      "currency": "GBP",
+      "issued": "2026-04-25",
+      "due_date": "2026-05-09",
+      "state": "overdue",
+      "owner": "book-keeper",
+      "notes": "50% milestone payment for J-2026-0042"
+    },
+    {
+      "id": "INV-2026-0012",
+      "client_id": "harborlight-bakery",
+      "amount": 480,
+      "currency": "GBP",
+      "issued": "2026-05-10",
+      "due_date": "2026-05-24",
+      "state": "sent",
+      "owner": "book-keeper"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "stage": "quoted",
+  "owner": "job-runner",
+  "next_action": "Send quote to client",
+  "due_date": null,
+  "last_touched": "2026-01-01",
+  "client_id": null,
+  "quoted_amount": null
+}

@@ -1,0 +1,5 @@
+{
+  "domains": ["inbox", "clients", "jobs", "finance", "marketing", "policies"],
+  "rolls_up_into": "data/latest-digest.json",
+  "regenerated_by": "scripts/daily-digest.js"
+}
